@@ -18,7 +18,6 @@ The repository contains **only the engine and the conversion tools**. It contain
   - `convert_objs.py`: objects, scripts and particles.
   - `convert_sound.py`: sound effects and music.
   - `convert_ui.py`: user interface.
-- `TEKNIK_PORTING.md`: explanation of the porting technique (Indonesian).
 
 ## Build (outline)
 1. Extract your game: `python3 tools/apk.py <game dir> extracted`.
