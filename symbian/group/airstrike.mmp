@@ -1,0 +1,41 @@
+// AirStrike demo for S60 3rd Edition FP2 (Nokia E72)
+TARGET          airstrike.exe
+TARGETTYPE      exe
+UID             0x100039CE 0xE0A7B002     // unprotected test-range UID (self-signed OK)
+SECUREID        0xE0A7B002
+EPOCSTACKSIZE   0x10000
+EPOCHEAPSIZE    0x100000 0x2000000        // 1 MB .. 32 MB
+CAPABILITY      None
+
+LANG            SC
+SOURCEPATH      ..\data
+START RESOURCE  airstrike.rss
+HEADER
+TARGETPATH      \resource\apps
+END
+START BITMAP    airstrike_aif.mbm
+TARGETPATH      \resource\apps
+SOURCEPATH      ..\data
+SOURCE          c24 appicon.bmp
+SOURCE          8 appicon_mask.bmp
+END
+START RESOURCE  airstrike_reg.rss
+TARGETPATH      \private\10003a3f\apps
+END
+
+SOURCEPATH      ..\src
+SOURCE          as_s60.cpp
+SOURCEPATH      ..\..\engine
+SOURCE          raster.c world.c game.c font.c vm.c ents.c ui.c snd.c
+
+USERINCLUDE     ..\src ..\..\engine
+SYSTEMINCLUDE   \epoc32\include \epoc32\include\stdapis
+
+LIBRARY         euser.lib apparc.lib cone.lib eikcore.lib avkon.lib
+LIBRARY         fbscli.lib ws32.lib bitgdi.lib libc.lib libm.lib efsrv.lib hal.lib
+LIBRARY         mediaclientaudiostream.lib
+
+// ARM11 VFP (E72 MXC300-30) - big win for the float setup code
+ALWAYS_BUILD_AS_ARM
+ARMFPU          vfpv2
+OPTION          GCCE -O2 -fno-strict-aliasing -fomit-frame-pointer -mfpu=vfp -mfloat-abi=softfp

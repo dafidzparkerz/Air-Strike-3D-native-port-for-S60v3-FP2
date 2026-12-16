@@ -1,0 +1,14 @@
+# Game files and anything derived from them: local only, never commit or ship
+extracted/
+data/
+build/
+re/*.asm
+docs_preview.png
+symbian/data/appicon*.bmp
+*.sis
+*.sisx
+# signing key
+*.key
+*.cer
+__pycache__/
+symbian/sis/errrd
