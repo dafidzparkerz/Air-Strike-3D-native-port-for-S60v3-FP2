@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """RCSL (Air Strike 3D compiled script) reader + disassembler. Format from AirStrike3D.exe 0x41cf91 / VM 0x41a610."""
 import struct, sys
 OPS = {0:'end',1:'mul',2:'div',3:'add',4:'sub',5:'and',6:'or',7:'lor',8:'land',9:'eq',0xa:'ne',0xb:'gt',0xc:'lt',

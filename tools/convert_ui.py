@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """Builds data/ui.dat (splash logos, title, menu text, end screens) from the user's own Air Strike 3D files.
    format: 'AWUI' u32 count, then per image: name[16] u16 w u16 h, w*h u16 RGB565, w*h u8 alpha"""
 import struct, sys, io, os

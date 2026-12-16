@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 /* PC test host: X11 window (libX11 loaded without headers), 2x scale.
    Keys: arrows = roll, space = camera turn, Esc = quit.
    Headless:  pc_x11 <datadir> --script <keys-per-frame file> <out-prefix>  (renders PPM frames) */

@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 #include "aw.h"
 #include <string.h>
 #include <stdlib.h>

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """Convert one Air Strike 3D mission (from the user's own extracted game data) to the
 compact E72 format.  usage: convert.py <extracted_dir> <mission_index 0-based> <out.aw>
 

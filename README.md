@@ -26,3 +26,8 @@ The repository contains **only the engine and the conversion tools**. It contain
 3. Build:
    - PC: `gcc -O2 -fno-strict-aliasing -o build/as_pc host/pc_x11.c engine/*.c -lm -ldl`
    - E72: `abld build gcce urel` in `symbian/group`, then `makesis` and `signsis` with your own certificate.
+
+## License
+The source code in this repository is free software. You can redistribute and/or modify it under the terms of the **GNU General Public License v3.0 or later** (see `LICENSE`).
+
+The license covers only this port's code and tools. Air Strike 3D, its data, models, textures, scripts, sounds and music belong to their original owners. They are not part of this repository and are not covered by the GPL.

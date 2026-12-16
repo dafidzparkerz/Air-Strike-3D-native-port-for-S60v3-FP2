@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 /* Software mixer. The host calls snd_mix() from its audio callback (same thread as the game on
    both the PC host and Symbian, so no locking). Music is IMA ADPCM decoded on the fly. */
 #include "snd.h"

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """Build the dynamic-object pack for one mission: object definitions (objects/*.obj), weapons (*.wpn),
 their models/sprites and the original RCSL scripts (copied verbatim, interpreted on device).
 

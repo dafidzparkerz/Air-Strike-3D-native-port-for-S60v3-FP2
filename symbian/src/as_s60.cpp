@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 // Air Strike 3D demo - S60 3rd Edition FP2 frontend (Nokia E72, 320x240 landscape)
 // Renders the portable engine into an EColor64K (RGB565) bitmap and blits it each frame.
 // Game logic runs at the original fixed 100 Hz tick; rendering as fast as the CPU allows.

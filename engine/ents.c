@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 /* Entity system + RCSL builtins for the Air Strike 3D port.
  * Behaviour follows AirStrike3D.exe where it was reverse-engineered (addresses noted). */
 #include "ents.h"

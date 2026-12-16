@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 /* RCSL script VM (Air Strike 3D), reimplemented from AirStrike3D.exe 0x41a610.
  * All script-addressable memory lives in one 32-bit cell arena so pointers are 32-bit
  * cell indices on every host (the original stores raw 32-bit pointers in float slots). */

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """Air Strike 3D .apk extractor (format from AirStrike3D.exe 0x402d10 / 0x403400).
 header: f32 version(1.0), u32 magic 0x9999, u32 dir_offset, u32 count, u8 key[1024]
 dir   : count * {char name[64]; u32 offset; u32 size; u32 encrypted}  XOR key[i % 1024]

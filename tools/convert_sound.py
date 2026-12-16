@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+# This program is free software under the GNU GPL v3 or later; see LICENSE.
 """Sound data for the E72 port.
 
   data/sfx.dat      "AWSF" u32 count, then per sample: char name[32] (lower case, '/' separators),

@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Air Strike 3D native port for S60v3 FP2 - Copyright (C) 2026 dafidzparkerz
+   This program is free software under the GNU GPL v3 or later; see LICENSE. */
 /* software sound mixer: sfx voices + one IMA ADPCM music stream, 22050 Hz stereo s16 out */
 #ifndef SND_H
 #define SND_H
